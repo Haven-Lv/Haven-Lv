@@ -1,28 +1,20 @@
 ## Hi, I'm Haven 👋
 
-专注于 **AI Agent / RAG 应用开发** 与 **Android 极简效率工具**。  
-Building practical AI systems and lightweight Android tools.
+专注于 **AI 应用开发、自动化工作流与 Android 效率工具**。  
+喜欢把日常需求做成简单、实用、易维护的工具。
 
-### Featured Projects
+Building practical AI applications, automation workflows and Android tools.
 
-| Project | Description | Stack |
+### 精选项目
+
+| 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
-| **[FMHY Global](https://github.com/Haven-Lv/fmhy-global)** | FMHY 非官方七语版，每日同步原站并自动翻译新增内容 · [访问网站](https://fmhy-global.pages.dev/) | `VitePress` `Workers AI` |
-| **[QuickJump](https://github.com/Haven-Lv/QuickJump)** | 一屏直达 8 个 App 取件码，零权限、零联网、深色模式 | `Kotlin` `Android` |
-| **[screenshot-ocr](https://github.com/Haven-Lv/screenshot-ocr)** | 截图分享即 OCR，ICU 中文分词 + 滑动选词，零第三方依赖 | `Java` `Android` `OCR` |
-| **[Hyper-Desktop-Backup](https://github.com/Haven-Lv/Hyper-Desktop-Backup)** | HyperOS 桌面图标布局备份 / 预览 / 恢复工具（Xiaomi 15 Ultra 实测） | `Python` `ADB` `HyperOS` |
-| **[keeper-kb](https://github.com/Haven-Lv/keeper-kb)** | 私域文档智能问答知识库（混合向量检索 + 知识图谱 + MCP） | `Python` `LangGraph` `Milvus` |
-| **[pot-app-translate-plugin-openai-compatible](https://github.com/Haven-Lv/pot-app-translate-plugin-openai-compatible)** | pot-desktop 通用 OpenAI 兼容翻译插件，支持模型自动发现、流式输出与思考力度控制 | `JavaScript` `pot-app` |
-
-### Tech Stack
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Ckotlin%2Cjava%2Cts%2Cfastapi%2Cmongodb%2Cdocker%2Candroidstudio%2Cgit%2Clinux&theme=dark&perline=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ckotlin%2Cjava%2Cts%2Cfastapi%2Cmongodb%2Cdocker%2Candroidstudio%2Cgit%2Clinux&theme=light&perline=10" />
-    <img src="https://skillicons.dev/icons?i=python%2Ckotlin%2Cjava%2Cts%2Cfastapi%2Cmongodb%2Cdocker%2Candroidstudio%2Cgit%2Clinux&theme=dark&perline=10" alt="Tech Stack" />
-  </picture>
-</p>
+| **[FMHY Global](https://github.com/Haven-Lv/fmhy-global)** | FMHY 非官方七语版，每日同步并翻译新增内容 · [访问网站](https://fmhy-global.pages.dev/) | `VitePress` `Workers AI` |
+| **[QuickJump](https://github.com/Haven-Lv/QuickJump)** | 一屏直达 8 个应用的取件码，无需联网 | `Kotlin` `Android` |
+| **[Screenshot OCR](https://github.com/Haven-Lv/screenshot-ocr)** | 截图识别、中文分词与滑动选词 | `Java` `OCR` |
+| **[Hyper Desktop Backup](https://github.com/Haven-Lv/Hyper-Desktop-Backup)** | 备份、预览和恢复 HyperOS 桌面布局 | `Python` `ADB` |
+| **[Keeper KB](https://github.com/Haven-Lv/keeper-kb)** | 支持混合检索与知识图谱的智能问答知识库 | `Python` `LangGraph` |
+| **[Pot AI Translator](https://github.com/Haven-Lv/pot-app-translate-plugin-openai-compatible)** | 支持 OpenAI 兼容接口的 Pot 翻译插件 | `JavaScript` `pot-app` |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Haven-Lv/Haven-Lv/output/github-contribution-grid-snake-dark.svg" />
