@@ -7,6 +7,7 @@ Building practical AI systems and lightweight Android tools.
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| **[FMHY Global](https://github.com/Haven-Lv/fmhy-global)** | FMHY 非官方七语版，每日同步原站并自动翻译新增内容 · [访问网站](https://fmhy-global.pages.dev/) | `VitePress` `Workers AI` |
 | **[QuickJump](https://github.com/Haven-Lv/QuickJump)** | 一屏直达 8 个 App 取件码，零权限、零联网、深色模式 | `Kotlin` `Android` |
 | **[screenshot-ocr](https://github.com/Haven-Lv/screenshot-ocr)** | 截图分享即 OCR，ICU 中文分词 + 滑动选词，零第三方依赖 | `Java` `Android` `OCR` |
 | **[Hyper-Desktop-Backup](https://github.com/Haven-Lv/Hyper-Desktop-Backup)** | HyperOS 桌面图标布局备份 / 预览 / 恢复工具（Xiaomi 15 Ultra 实测） | `Python` `ADB` `HyperOS` |
