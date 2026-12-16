@@ -13,7 +13,7 @@ Building practical AI applications, automation workflows and Android tools.
 | **[QuickJump](https://github.com/Haven-Lv/QuickJump)** | 一屏直达 8 个应用的取件码，无需联网 | `Kotlin` `Android` |
 | **[Screenshot OCR](https://github.com/Haven-Lv/screenshot-ocr)** | 截图识别、中文分词与滑动选词 | `Java` `OCR` |
 | **[Hyper Desktop Backup](https://github.com/Haven-Lv/Hyper-Desktop-Backup)** | 备份、预览和恢复 HyperOS 桌面布局 | `Python` `ADB` |
-| **[Keeper KB](https://github.com/Haven-Lv/keeper-kb)** | 支持混合检索与知识图谱的智能问答知识库 | `Python` `LangGraph` |
+| **[CloudTrim](https://github.com/Haven-Lv/CloudTrim)** | 云乐简栏，按需隐藏网易云音乐底栏的关注、笔记等入口 | `Java` `LSPosed` |
 | **[Pot AI Translator](https://github.com/Haven-Lv/pot-app-translate-plugin-openai-compatible)** | 支持 OpenAI 兼容接口的 Pot 翻译插件 | `JavaScript` `pot-app` |
 
 <picture>
